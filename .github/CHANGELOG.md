@@ -6,6 +6,24 @@ release, `feat:` a minor one, and a breaking change a major one. Entries are
 written by [release-please](https://github.com/googleapis/release-please) from
 the [Conventional Commits](https://www.conventionalcommits.org) on `main`.
 
+## [1.2.0](https://github.com/sameeralam3127/llm-dev-kit/compare/v1.1.1...v1.2.0) (2026-11-29)
+
+
+### Features
+
+* **web:** use the bracketed-spark logo for the favicon and brand mark ([#183](https://github.com/sameeralam3127/llm-dev-kit/issues/183)) ([#184](https://github.com/sameeralam3127/llm-dev-kit/issues/184)) ([2bc9854](https://github.com/sameeralam3127/llm-dev-kit/commit/2bc98544fa1506071115a444e32226c26029de44))
+
+
+### Bug fixes
+
+* **gateway:** fail over quickly when a rag-service replica dies ([#179](https://github.com/sameeralam3127/llm-dev-kit/issues/179)) ([e778483](https://github.com/sameeralam3127/llm-dev-kit/commit/e778483691cc0cbd5f01ad48df18857fe7b7c58d))
+
+
+### Documentation
+
+* list v1.1.0 and v1.1.1 in the README's project status ([#174](https://github.com/sameeralam3127/llm-dev-kit/issues/174)) ([77d92c2](https://github.com/sameeralam3127/llm-dev-kit/commit/77d92c2c4a2c497a3a3e7519d915dc50db18e943))
+* retake the README screenshots with the new logo ([#186](https://github.com/sameeralam3127/llm-dev-kit/issues/186)) ([243b24c](https://github.com/sameeralam3127/llm-dev-kit/commit/243b24c117662feeb4b6eb370a134ce4c95ce9e4))
+
 ## [1.1.1](https://github.com/sameeralam3127/llm-dev-kit/compare/v1.1.0...v1.1.1) (2026-11-28)
 
 
